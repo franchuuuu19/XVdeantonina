@@ -12,3 +12,12 @@ document.querySelector(".envelope").addEventListener("click", () => {
   musica.play().catch(console.error);
 });
 </script>
+ <script>
+document.addEventListener("click", function(e) {
+  const boton = e.target.closest("a, button");
+  if (boton && /confirmar asistencia/i.test(boton.textContent)) {
+    e.preventDefault();
+    window.open("https://docs.google.com/forms/d/e/1FAIpQLSfeUechwQQPKMCbrck_zp94hip_4l_k1jxK8Fbcjfjhon9kTw/viewform", "_blank");
+  }
+});
+</script>
